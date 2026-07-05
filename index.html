@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APEX MOTORS — Engineering Tomorrow</title>
+  <meta name="description" content="APEX ONE. 1,850 HP. 480 km/h. The future has arrived. Crafted without compromise." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══ Preloader ═══ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__mark">
+      <span class="preloader__word" id="preWord">
+        <span>A</span><span>P</span><span>E</span><span>X</span>
+      </span>
+      <span class="preloader__sub">MOTORS</span>
+    </div>
+    <div class="preloader__meter"><i id="preBar"></i></div>
+    <div class="preloader__pct" id="prePct">00</div>
+  </div>
+
+  <!-- ═══ Custom cursor ═══ -->
+  <div class="cursor" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ═══ Ambient particles ═══ -->
+  <canvas id="dust" aria-hidden="true"></canvas>
+
+  <!-- ═══ Nav ═══ -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top" data-hover>APEX<span>&nbsp;MOTORS</span></a>
+    <nav class="nav__links">
+      <a href="#performance" data-hover>Performance</a>
+      <a href="#engineering" data-hover>Engineering</a>
+      <a href="#gallery" data-hover>Design</a>
+    </nav>
+    <a class="nav__cta" href="#finale" data-hover><span>Reserve</span></a>
+  </header>
+
+  <main id="top">
+
+    <!-- ═══ ACT I — Hero + scroll-scrubbed film + colour reveal ═══ -->
+    <section class="act1" id="act1">
+      <div class="act1__stage">
+        <div class="film">
+          <video id="vid1" class="film__video" muted playsinline preload="auto"
+                 src="assets/hero-scrub.mp4" poster="assets/poster-hero.jpg"></video>
+          <div class="film__grain"></div>
+          <div class="film__vignette"></div>
+        </div>
+
+        <!-- Hero typography -->
+        <div class="hero" id="hero">
+          <p class="hero__eyebrow" id="heroEyebrow">Est. 2026 &nbsp;·&nbsp; Molsheim of the New World</p>
+          <h1 class="hero__title" aria-label="APEX MOTORS">
+            <span class="hero__word" id="wordApex">APEX</span>
+            <span class="hero__word hero__word--thin" id="wordMotors">MOTORS</span>
+          </h1>
+          <p class="hero__tag" id="heroTag">Engineering&nbsp;Tomorrow.</p>
+          <div class="hero__hint" id="heroHint">
+            <span>Scroll to begin</span>
+            <i></i>
+          </div>
+        </div>
+
+        <!-- Floating specifications -->
+        <div class="spec spec--1" data-spec>
+          <em>01 / Top speed</em>
+          <strong>480 <small>km/h</small></strong>
+          <p>Verified. Papenburg, closed circuit.</p>
+        </div>
+        <div class="spec spec--2" data-spec>
+          <em>02 / Output</em>
+          <strong>1,850 <small>HP</small></strong>
+          <p>Quad-motor. One heartbeat.</p>
+        </div>
+        <div class="spec spec--3" data-spec>
+          <em>03 / 0–100 km/h</em>
+          <strong>1.9 <small>s</small></strong>
+          <p>Faster than your next thought.</p>
+        </div>
+        <div class="spec spec--4" data-spec>
+          <em>04 / Active aerodynamics</em>
+          <strong>1,400 <small>kg</small></strong>
+          <p>Downforce at 300 km/h. The air, employed.</p>
+        </div>
+        <div class="spec spec--5" data-spec>
+          <em>05 / Carbon monocoque</em>
+          <strong>1,200 <small>kg</small></strong>
+          <p>Dry weight. Woven, cured, obsessed over.</p>
+        </div>
+
+        <!-- Colour reveal chapter -->
+        <div class="finishes" id="finishes">
+          <p class="finishes__eyebrow">The Atelier &nbsp;·&nbsp; Three Finishes</p>
+          <div class="finishes__names">
+            <h2 class="finish" data-finish="obsidian"><span>Obsidian</span> <span>Black</span></h2>
+            <h2 class="finish" data-finish="crimson"><span>Crimson</span> <span>Velocity</span></h2>
+            <h2 class="finish" data-finish="titanium"><span>Liquid</span> <span>Titanium</span></h2>
+          </div>
+          <div class="finishes__dots">
+            <i data-dot="obsidian"></i><i data-dot="crimson"></i><i data-dot="titanium"></i>
+          </div>
+        </div>
+        <div class="aura" id="aura"></div>
+        <div class="sweep" id="sweep"></div>
+      </div>
+    </section>
+
+    <!-- ═══ Performance — editorial numbers ═══ -->
+    <section class="perf" id="performance">
+      <div class="perf__streaks" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="perf__inner">
+        <p class="section-eyebrow reveal">Performance</p>
+        <h2 class="perf__headline reveal">Numbers written<br /><em>in lightning.</em></h2>
+        <div class="perf__grid">
+          <div class="stat reveal" data-count="480" data-decimals="0">
+            <strong><span class="stat__num">0</span><small>km/h</small></strong>
+            <span class="stat__rule"></span>
+            <p>Top speed — a number no production car has touched.</p>
+          </div>
+          <div class="stat reveal" data-count="1850" data-decimals="0" data-comma="1">
+            <strong><span class="stat__num">0</span><small>HP</small></strong>
+            <span class="stat__rule"></span>
+            <p>Four axial-flux motors, torque measured in disbelief.</p>
+          </div>
+          <div class="stat reveal" data-count="1.9" data-decimals="1">
+            <strong><span class="stat__num">0.0</span><small>s · 0–100</small></strong>
+            <span class="stat__rule"></span>
+            <p>Launch is not an event. It is an absence of delay.</p>
+          </div>
+          <div class="stat reveal" data-count="1200" data-decimals="0" data-comma="1">
+            <strong><span class="stat__num">0</span><small>kg</small></strong>
+            <span class="stat__rule"></span>
+            <p>Full carbon construction. Lighter than the legend it replaces.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ Engineering ═══ -->
+    <section class="eng" id="engineering">
+      <div class="eng__inner">
+        <p class="section-eyebrow reveal">Engineering</p>
+        <h2 class="eng__headline reveal">Obsession,<br /><em>made structural.</em></h2>
+        <div class="eng__grid">
+          <article class="card reveal" data-parallax="-24">
+            <span class="card__index">01</span>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M24 5 42 15v18L24 43 6 33V15L24 5Z"/><path d="M24 5v38M6 15l36 18M42 15 6 33" opacity=".4"/></svg>
+            <h3>Carbon Fiber Monocoque</h3>
+            <p>A single woven cell, autoclave-cured for 72 hours. Torsional rigidity of 65,000 Nm/degree — a vault you sit inside.</p>
+          </article>
+          <article class="card reveal" data-parallax="18">
+            <span class="card__index">02</span>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 30c10-2 18-8 24-16"/><path d="M10 36c12-2 22-10 28-22" opacity=".4"/><path d="M30 32h14M34 38h10" /></svg>
+            <h3>Active Aerodynamics</h3>
+            <p>Fourteen control surfaces reshape the body 100 times per second. The wing brakes, banks, and disappears at will.</p>
+          </article>
+          <article class="card reveal" data-parallax="-14">
+            <span class="card__index">03</span>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="24" cy="24" r="9"/><path d="M24 3v6M24 39v6M3 24h6M39 24h6M9 9l4 4M35 35l4 4M39 9l-4 4M13 35l-4 4" opacity=".5"/></svg>
+            <h3>AI-Assisted Performance</h3>
+            <p>A neural co-driver reads the road 900 metres ahead, pre-loading suspension and torque before you ask.</p>
+          </article>
+          <article class="card reveal" data-parallax="22">
+            <span class="card__index">04</span>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="14" cy="34" r="8"/><circle cx="34" cy="14" r="8" opacity=".5"/><path d="M20 28 28 20M14 34h.01M34 14h.01"/></svg>
+            <h3>Electric Torque Vectoring</h3>
+            <p>Each wheel commanded independently, 10,000 corrections per second. Corners stop being obstacles.</p>
+          </article>
+          <article class="card reveal card--wide" data-parallax="-10">
+            <span class="card__index">05</span>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M8 40V22M8 22a8 8 0 0 1 8-8h16a8 8 0 0 1 8 8M40 40V22" /><path d="M8 32h32" opacity=".4"/><path d="M20 14V8m8 6V8"/></svg>
+            <h3>Adaptive Suspension</h3>
+            <p>Magnetorheological dampers stiffen in 4 milliseconds — from concours-lawn glide to circuit-kerb violence, without a mode button. The car simply knows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ ACT II — The details, scrubbed film ═══ -->
+    <section class="act2" id="act2">
+      <div class="act2__stage">
+        <div class="act2__mask" id="act2Mask">
+          <video id="vid2" class="film__video" muted playsinline preload="auto"
+                 src="assets/showcase-scrub.mp4" poster="assets/frames/show-0.8.jpg"></video>
+          <div class="film__grain"></div>
+          <div class="film__vignette"></div>
+        </div>
+        <p class="act2__eyebrow" id="act2Eyebrow">The Details &nbsp;·&nbsp; Closer</p>
+        <div class="cap cap--1" data-cap><em>Presence</em><h3>It stands still<br />at 480.</h3></div>
+        <div class="cap cap--2" data-cap><em>Carbon</em><h3>Woven,<br />not welded.</h3></div>
+        <div class="cap cap--3" data-cap><em>Vision</em><h3>Eyes that read<br />the dark.</h3></div>
+        <div class="cap cap--4" data-cap><em>Braking</em><h3>410 mm of<br />carbon-ceramic.</h3></div>
+        <div class="cap cap--5" data-cap><em>Optics</em><h3>Machined<br />to a mirror.</h3></div>
+        <div class="cap cap--6" data-cap><em>Aero</em><h3>The wing<br />that thinks.</h3></div>
+      </div>
+    </section>
+
+    <!-- ═══ Horizontal showcase ═══ -->
+    <section class="gal" id="gallery">
+      <div class="gal__stage">
+        <header class="gal__head">
+          <p class="section-eyebrow">Design Study</p>
+          <h2>Every angle,<br /><em>an argument.</em></h2>
+        </header>
+        <div class="gal__track" id="galTrack">
+          <figure class="panel" data-hover>
+            <div class="panel__img"><img src="assets/frames/hero-1.2.jpg" alt="APEX ONE silhouette, side profile under studio light" loading="lazy" /></div>
+            <figcaption class="glass"><em>01</em><span>Silhouette — drawn by the wind</span></figcaption>
+          </figure>
+          <figure class="panel" data-hover>
+            <div class="panel__img"><img src="assets/frames/show-2.5.jpg" alt="Carbon fiber front fascia close-up" loading="lazy" /></div>
+            <figcaption class="glass"><em>02</em><span>Carbon weave — laid by hand</span></figcaption>
+          </figure>
+          <figure class="panel" data-hover>
+            <div class="panel__img"><img src="assets/frames/show-4.8.jpg" alt="Forged wheel and carbon-ceramic brake disc" loading="lazy" /></div>
+            <figcaption class="glass"><em>03</em><span>Forged magnesium — 410&nbsp;mm ceramics</span></figcaption>
+          </figure>
+          <figure class="panel" data-hover>
+            <div class="panel__img"><img src="assets/frames/show-7.2.jpg" alt="Carbon wing mirror catching a lens flare" loading="lazy" /></div>
+            <figcaption class="glass"><em>04</em><span>Optics — machined to a mirror</span></figcaption>
+          </figure>
+          <figure class="panel" data-hover>
+            <div class="panel__img"><img src="assets/frames/hero-6.0.jpg" alt="Glass canopy roof from above" loading="lazy" /></div>
+            <figcaption class="glass"><em>05</em><span>Canopy — a cockpit of sky</span></figcaption>
+          </figure>
+          <figure class="panel" data-hover>
+            <div class="panel__img"><img src="assets/frames/show-9.4.jpg" alt="Rear wing with red light signature" loading="lazy" /></div>
+            <figcaption class="glass"><em>06</em><span>Signature — written in light</span></figcaption>
+          </figure>
+        </div>
+        <div class="gal__progress"><i id="galBar"></i></div>
+      </div>
+    </section>
+
+    <!-- ═══ Finale ═══ -->
+    <section class="finale" id="finale">
+      <video id="vid3" class="finale__video" muted playsinline preload="metadata"
+             src="assets/showcase.mp4" poster="assets/poster-final.jpg"></video>
+      <div class="finale__shade"></div>
+      <div class="finale__inner">
+        <p class="section-eyebrow reveal">APEX ONE &nbsp;·&nbsp; 99 units, worldwide</p>
+        <h2 class="finale__title">
+          <span class="line"><span>THE FUTURE</span></span>
+          <span class="line"><span>HAS ARRIVED</span></span>
+        </h2>
+        <p class="finale__sub reveal">Crafted Without Compromise.</p>
+        <button class="reserve" id="reserveBtn" data-hover>
+          <span class="reserve__halo"></span>
+          <span class="reserve__label">Reserve Yours</span>
+          <span class="reserve__arrow">→</span>
+        </button>
+        <p class="finale__note reveal">Private commission · €3.4M · First deliveries 2027</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>APEX MOTORS</span>
+    <span>A design fiction. No cars were harmed.</span>
+    <span>© 2026</span>
+  </footer>
+
+  <!-- ═══ Reserve dialog ═══ -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__scrim" id="modalScrim"></div>
+    <div class="modal__card glass" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" id="modalClose" data-hover aria-label="Close">✕</button>
+      <p class="section-eyebrow">Private Commission</p>
+      <h3 id="modalTitle">Begin the conversation.</h3>
+      <p class="modal__copy">Our atelier will contact you within 24 hours. Discretion assured.</p>
+      <form id="reserveForm">
+        <label for="emailInput">Email</label>
+        <input id="emailInput" type="email" required placeholder="you@example.com" autocomplete="email" />
+        <button type="submit" class="reserve reserve--small" data-hover>
+          <span class="reserve__halo"></span>
+          <span class="reserve__label">Request Allocation</span>
+        </button>
+      </form>
+      <p class="modal__done" id="modalDone">Received. The atelier will find you. <em>— APEX</em></p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
